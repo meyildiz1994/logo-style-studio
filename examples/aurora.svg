@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="tile"><rect width="512" height="512" rx="112"/></clipPath>
+    <filter id="mesh" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+  </defs>
+  <g id="base" clip-path="url(#tile)">
+    <rect width="512" height="512" fill="#6A82FB"/>
+    <g filter="url(#mesh)">
+      <circle cx="90" cy="420" r="200" fill="#43E97B"/>
+      <circle cx="420" cy="120" r="190" fill="#FC5C7D"/>
+      <circle cx="380" cy="440" r="160" fill="#38F9D7"/>
+    </g>
+  </g>
+  <circle id="text" cx="256" cy="256" r="88" fill="none" stroke="#fff" stroke-width="34"/>
+</svg>
