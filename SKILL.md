@@ -1,6 +1,6 @@
 ---
 name: logo-style-studio
-description: Design original logos as clean SVG in a named global design style — glassmorphism, neumorphism, claymorphism, liquid glass, neubrutalism, flat, Swiss, Bauhaus, Memphis, Art Deco, Y2K, gradient, negative space, monoline and more. Use whenever someone asks for a logo, logomark, wordmark, app icon or brand mark, especially when they name a style or want style options.
+description: Design original, non-generic logos as SVG in named global styles: glassmorphism, neumorphism, claymorphism, liquid glass, neubrutalism, Swiss, Bauhaus, Y2K. Use for any logo, wordmark or app icon.
 ---
 
 # Logo Style Studio
@@ -12,6 +12,7 @@ Turn a short brief into an original, production-ready logo in a recognizable glo
 - **Original work only.** Never copy, trace or closely imitate an existing logo, mascot or trademark (no "like the Apple logo but…"). A style is a set of techniques; borrow techniques, never marks. If the brief describes an existing brand's mark, say so in one line and propose an original direction.
 - **Logos must survive being small.** Every concept needs a version that reads at 16–32 px and works in one flat color. Effects (glass, blur, shadows) live on top of a solid underlying shape, never instead of it.
 - **Real text, real fonts.** Use web-safe or Google Fonts named explicitly in the SVG `font-family`, and also provide an outlined version when a converter is available (see "Exports"). Never invent letterforms that depend on a font the user won't have without saying which font it is.
+- **No AI slop.** A logo is an idea, not an effect. Before drawing, reject the first obvious metaphor (lightbulb = ideas, brain/circuit = AI, rocket = growth, leaf = eco, globe = global, swoosh, generic sparkle) unless the brief truly earns it. Don't default to "first letter in a rounded gradient tile", purple-to-pink gradients or Inter for every brand. Each concept must answer "why this shape for *this* brand?" in one sentence that would not fit a competitor. If a concept would still work after swapping the brand name, it's generic: push it further.
 - **Speak the user's language.** Reply in the language the user writes in; keep SVG ids and file names in English ASCII.
 
 ## Workflow
@@ -45,7 +46,7 @@ Follow `references/svg-recipes.md` for the exact filter/gradient code of each ef
 - Contrast: text vs. background ≥ 4.5:1 in the primary version.
 
 ### 5. Deliverables per chosen concept
-Write into an output folder `logo-<brand-slug>/`:
+Write into an output folder `logo-<brand-slug>/` (in Claude apps, put it under `/mnt/user-data/outputs/` so the user can download the files):
 | File | What |
 |---|---|
 | `<slug>-primary.svg` | Full style version, symbol + wordmark |
@@ -55,7 +56,7 @@ Write into an output folder `logo-<brand-slug>/`:
 | `<slug>-horizontal.svg` | Horizontal lockup (optional when the mark is a wordmark) |
 
 ### 6. Exports and self-check
-Run `python3 scripts/render.py logo-<brand-slug>/` — it renders every SVG to PNG (16, 32, 64, 180, 512, 1024 px) and builds `preview.png`, a sheet showing all versions on light and dark backgrounds plus tiny sizes. **Open preview.png and look at it** before presenting:
+Run `python3 <this-skill-folder>/scripts/render.py logo-<brand-slug>/` — it renders every SVG to PNG (16, 32, 64, 180, 512, 1024 px) and builds `preview.png`, a sheet showing all versions on light and dark backgrounds plus tiny sizes. **Open preview.png and look at it** before presenting:
 - Does the 16/32 px version still read? If not, simplify.
 - Are effects rendering (filters can fail in some renderers)? If the script warns that it fell back to a renderer without filter support, say so.
 - Is any text clipped or overlapping?
