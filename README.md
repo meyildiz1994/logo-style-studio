@@ -17,7 +17,11 @@ Claude writes the logo as clean, editable **SVG**, exports **PNG sizes** (16 →
 
 ## Install
 
-**Claude apps (web / desktop):** download this repo as a ZIP (or the release `.zip`) and add it as a custom skill in Claude's Skills settings.
+**Claude apps (web / desktop):**
+1. Download [`dist/logo-style-studio.zip`](dist/logo-style-studio.zip) (use this file, not GitHub's "Download ZIP" button, because the folder inside must be named `logo-style-studio`). Don't unzip it.
+2. In Claude, go to **Settings → Capabilities** and turn on **Code execution and file creation**.
+3. Go to **Customize → Skills**, click **+** → **Create skill** → **Upload a skill**, and select the ZIP.
+4. Make sure the skill is toggled on, then ask Claude for a logo.
 
 **Claude Code:**
 ```bash
@@ -55,6 +59,7 @@ logo-style-studio/
 │   ├── svg-recipes.md        # tested SVG effect code
 │   └── style-matching.md     # industry / personality → style
 ├── scripts/render.py         # PNG exports + preview sheet
+├── dist/logo-style-studio.zip  # ready-to-upload package
 └── examples/                 # reference SVG for each effect
 ```
 
@@ -72,7 +77,7 @@ MIT
 
 Claude logoyu düzenlenebilir **SVG** olarak yazar, **PNG boyutlarını** (16–1024 px) çıkarır ve açık/koyu zeminde **önizleme sayfası** hazırlar. Her logo için ana sürüm, sadece ikon, efektsiz düz sürüm, tek renkli sürümler ve yatay yerleşim gelir.
 
-**Kurulum:** Repoyu ZIP olarak indirip Claude'un Skills ayarlarından özel skill olarak ekleyebilirsin. Claude Code kullanıyorsan yukarıdaki `git clone` komutunu çalıştırman yeterli.
+**Kurulum:** `dist/logo-style-studio.zip` dosyasını indir ama açma (GitHub'ın "Download ZIP" butonunu kullanma). Claude'da **Settings → Capabilities** altında **Code execution and file creation** seçeneğini aç. Sonra **Customize → Skills → + → Create skill → Upload a skill** yolunu izleyip ZIP'i seç. Claude Code kullanıyorsan yukarıdaki `git clone` komutunu çalıştırman yeterli.
 
 **Kullanım:** Claude'a şöyle yazman yeterli: *"Mira adlı meditasyon uygulamam için glassmorphism logo yap, sakin ve premium olsun"* ya da *"Kahve dükkânım için logo, 3 stil öner."*
 
