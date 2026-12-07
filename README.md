@@ -18,10 +18,12 @@ Claude writes the logo as clean, editable **SVG**, exports **PNG sizes** (16 →
 ## Install
 
 **Claude apps (web / desktop):**
-1. Download [`dist/logo-style-studio.zip`](dist/logo-style-studio.zip) (use this file, not GitHub's "Download ZIP" button, because the folder inside must be named `logo-style-studio`). Don't unzip it.
-2. In Claude, go to **Settings → Capabilities** and turn on **Code execution and file creation**.
-3. Go to **Customize → Skills**, click **+** → **Create skill** → **Upload a skill**, and select the ZIP.
-4. Make sure the skill is toggled on, then ask Claude for a logo.
+1. Download [`logo-style-studio.zip`](https://github.com/meyildiz1994/logo-style-studio/raw/main/dist/logo-style-studio.zip) (use this file, not GitHub's "Download ZIP" button, because the folder inside must be named `logo-style-studio`). Don't unzip it. Safari on Mac may unzip it automatically: download it with Chrome, or turn off "Open safe files after downloading".
+2. In Claude, go to **Settings → Capabilities** and turn on **Code execution and file creation** (called **Create and edit files** in newer layouts).
+3. Open **Customize → Plugins** (older layouts: **Customize → Skills**), click **Add → Upload plugin** (older layouts: **+ → Create skill → Upload a skill**), select the ZIP and click **Upload**.
+4. The skill appears under **Your plugins** when you filter by **Skills**. Start a new chat and ask Claude for a logo.
+
+Available on Free, Pro, Max, Team and Enterprise plans. On Team/Enterprise an owner must enable skills first.
 
 **Claude Code:**
 ```bash
@@ -77,7 +79,7 @@ MIT
 
 Claude logoyu düzenlenebilir **SVG** olarak yazar, **PNG boyutlarını** (16–1024 px) çıkarır ve açık/koyu zeminde **önizleme sayfası** hazırlar. Her logo için ana sürüm, sadece ikon, efektsiz düz sürüm, tek renkli sürümler ve yatay yerleşim gelir.
 
-**Kurulum:** `dist/logo-style-studio.zip` dosyasını indir ama açma (GitHub'ın "Download ZIP" butonunu kullanma). Claude'da **Settings → Capabilities** altında **Code execution and file creation** seçeneğini aç. Sonra **Customize → Skills → + → Create skill → Upload a skill** yolunu izleyip ZIP'i seç. Claude Code kullanıyorsan yukarıdaki `git clone` komutunu çalıştırman yeterli.
+**Kurulum:** [`logo-style-studio.zip`](https://github.com/meyildiz1994/logo-style-studio/raw/main/dist/logo-style-studio.zip) dosyasını indir ama açma (GitHub'ın "Download ZIP" butonunu kullanma; Mac'te Safari ZIP'i kendiliğinden açarsa Chrome ile indir). Claude'da **Settings → Capabilities** altında **Code execution and file creation** (yeni arayüzde **Create and edit files**) seçeneğini aç. Sonra **Customize → Plugins → Add → Upload plugin** yolunu izleyip ZIP'i seç ve **Upload**'a bas (eski arayüzde: **Customize → Skills → + → Create skill → Upload a skill**). Yeni bir sohbet açıp logo iste. Claude Code kullanıyorsan yukarıdaki `git clone` komutunu çalıştırman yeterli.
 
 **Kullanım:** Claude'a şöyle yazman yeterli: *"Mira adlı meditasyon uygulamam için glassmorphism logo yap, sakin ve premium olsun"* ya da *"Kahve dükkânım için logo, 3 stil öner."*
 
